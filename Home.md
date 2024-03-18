@@ -1,0 +1,24 @@
+# Table of content
+1. [What is the ASU Edugate](#Heading-1)
+2. [How to sign in](#Heading-2)
+3. [Where to see your courses](#Heading-3)
+4. [How to submit your assignments](#Heading-4)
+
+# What is ASU Edugate
+It is a website for ASU students and doctors to use for seeing their courses slides, assignments and content that are uploaded by their doctors to solve and learn from it.
+
+## prerequisite
+To be ASU student
+
+# How to sign in
+1. go to [https://edugate.asu.edu.jo/login/index.php](https://edugate.asu.edu.jo/login/index.php)
+2. press on the ASU-Account button
+3. Enter your email and password
+
+## prerequisite
+To have a course table and all sections opened
+
+# Where to see your courses
+*
+*
+# How to submit your assignments
