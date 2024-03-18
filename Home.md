@@ -6,6 +6,7 @@
 5. [Reference](#Reference)
 
 # What is ASU Edugate
+
 It is a website for applied science university students and doctors to use for seeing their courses slides, assignments and content that are uploaded by their doctors to solve and learn from it.
 
 <div align="left">
@@ -18,10 +19,14 @@ It is a website for applied science university students and doctors to use for s
 To be an ASU student or doctor.
 
 # How to sign in
+
 1. go to [https://edugate.asu.edu.jo/login/index.php](https://edugate.asu.edu.jo/login/index.php)
 2. press on the ASU-Account button
-
+![](https://github.com/LiyanSaleh1/SDD_LabEx/blob/main/Screenshot%202024-03-18%20211233.png)
 3. Enter your email and password
+![](https://github.com/LiyanSaleh1/SDD_LabEx/blob/main/Screenshot%202024-03-18%20211433.png)
+4. press sign in
+![](https://github.com/LiyanSaleh1/SDD_LabEx/blob/main/Screenshot%202024-03-18%20211705.png)
 
 ## prerequisite
 To have a course table and all sections opened
