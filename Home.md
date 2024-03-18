@@ -3,7 +3,7 @@
 2. [How to sign in](#Heading-2)
 3. [Where to see your courses](#Heading-3)
 4. [How to submit your assignments](#Heading-4)
-
+5. [Reference](#Heading-5)
 # What is ASU Edugate
 It is a website for ASU students and doctors to use for seeing their courses slides, assignments and content that are uploaded by their doctors to solve and learn from it.
 
@@ -28,6 +28,6 @@ Have an assignment uploaded by your doctor
 # How to submit your assignments
 1. enter your course
 2. press on the assignment button
-3.
-4.
-5.
+3. make a submission
+
+# Reference 
