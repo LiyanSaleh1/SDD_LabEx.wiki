@@ -9,12 +9,6 @@
 
 It is a website for applied science university students and doctors to use for seeing their courses slides, assignments and content that are uploaded by their doctors to solve and learn from it.
 
-<div align="left">
-<a href="https://www.youtube.com/watch?v=bGx2NJdOuIFUuc6F"> 
-<img src="https://img.youtube.com/vi/bGx2NJdOuIFUuc6F/0.jpg" style="width:100%;"> 
-</a> 
-</div>
-
 # How to sign in?
 ## prerequisite
 To be an ASU student or doctor.
