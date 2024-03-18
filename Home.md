@@ -19,6 +19,7 @@ To be ASU student
 To have a course table and all sections opened
 
 # Where to see your courses
-*
-*
+* from the course overview 
+* my courses from the left
+
 # How to submit your assignments
