@@ -22,4 +22,12 @@ To have a course table and all sections opened
 * from the course overview 
 * my courses from the left
 
+## prerequisite
+Have an assignment uploaded by your doctor
+
 # How to submit your assignments
+1. enter your course
+2. press on the assignment button
+3.
+4.
+5.
