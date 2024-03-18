@@ -42,10 +42,24 @@ To have a course table registered and all sections opened.
 
 # How to submit your assignments?
 ## prerequisite
-Have an assignment uploaded by your doctor
+Have an assignment uploaded by your doctor.
 ### Steps
-1. enter your course
-2. press on the assignment button
+1. go to your assignment 
+
+![](https://github.com/LiyanSaleh1/SDD_LabEx/blob/main/Screenshot%202024-03-18%20214907.png)
+
+2. press on the add submission button
+
+![](https://github.com/LiyanSaleh1/SDD_LabEx/blob/main/Screenshot%202024-03-18%20215252.png)
+
 3. make a submission
+
+4. press on save changes 
+
+![](https://github.com/LiyanSaleh1/SDD_LabEx/blob/main/Screenshot%202024-03-18%20215824.png)
+
+5. you can also edit or remove submission
+
+![](https://github.com/LiyanSaleh1/SDD_LabEx/blob/main/Screenshot%202024-03-18%20220104.png)
 
 # Reference 
